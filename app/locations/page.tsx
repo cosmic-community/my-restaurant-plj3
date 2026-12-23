@@ -16,7 +16,7 @@ export default async function LocationsPage() {
       ) : (
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {locations.map((location) => (
-            <LocationCard key={location.id} location={location} detailed />
+            <LocationCard key={location.id} location={location} />
           ))}
         </div>
       )}
